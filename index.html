@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shadow Official</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+color:white;
+text-align:center;
+overflow-x:hidden;
+background:linear-gradient(-45deg,#000,#1a1a1a,#000,#2b2b2b);
+background-size:400% 400%;
+animation:bgmove 12s infinite linear;
+}
+
+/* BACKGROUND ANIMATION */
+
+@keyframes bgmove{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+/* GOLD PARTICLES */
+
+.particle{
+position:fixed;
+width:4px;
+height:4px;
+background:gold;
+border-radius:50%;
+animation:float 10s infinite linear;
+opacity:0.7;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+}
+100%{
+transform:translateY(-10vh);
+}
+}
+
+/* HEADER */
+
+.header{
+padding:40px 20px;
+}
+
+.logo{
+width:110px;
+height:110px;
+border-radius:50%;
+border:3px solid gold;
+box-shadow:0 0 30px gold;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{box-shadow:0 0 15px gold;}
+to{box-shadow:0 0 40px gold;}
+}
+
+.title{
+font-size:42px;
+color:gold;
+margin-top:12px;
+letter-spacing:3px;
+animation:floatText 4s infinite ease-in-out;
+}
+
+@keyframes floatText{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-5px)}
+}
+
+.subtitle{
+color:#bbb;
+letter-spacing:4px;
+}
+
+/* SCRIPT GRID */
+
+.container{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
+padding:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:28px;
+border-radius:18px;
+backdrop-filter:blur(8px);
+box-shadow:0 0 15px rgba(255,215,0,0.25);
+transition:0.3s;
+animation:fadein 1s;
+}
+
+.card:hover{
+transform:scale(1.06);
+box-shadow:0 0 30px gold;
+}
+
+.card a{
+text-decoration:none;
+color:gold;
+font-weight:bold;
+font-size:16px;
+}
+
+.card i{
+margin-right:8px;
+}
+
+/* BUTTONS */
+
+.bigbtn{
+margin:15px 20px;
+padding:18px;
+border-radius:16px;
+background:rgba(255,255,255,0.05);
+box-shadow:0 0 15px rgba(255,215,0,0.3);
+transition:0.3s;
+animation:fadein 1.5s;
+}
+
+.bigbtn:hover{
+transform:scale(1.05);
+box-shadow:0 0 30px gold;
+}
+
+.bigbtn a{
+text-decoration:none;
+color:gold;
+font-size:16px;
+font-weight:bold;
+}
+
+.bigbtn i{
+margin-right:10px;
+}
+
+/* FADE */
+
+@keyframes fadein{
+from{opacity:0; transform:translateY(20px)}
+to{opacity:1; transform:translateY(0)}
+}
+
+/* FOOTER */
+
+.footer{
+margin-top:30px;
+padding-bottom:25px;
+color:#777;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- PARTICLES -->
+
+<script>
+for(let i=0;i<40;i++){
+let p=document.createElement("div");
+p.className="particle";
+p.style.left=Math.random()*100+"vw";
+p.style.animationDuration=(5+Math.random()*10)+"s";
+document.body.appendChild(p);
+}
+</script>
+
+
+<div class="header">
+
+<img src="logo.png" class="logo">
+
+<div class="title">SHADOW OFFICIAL</div>
+<div class="subtitle">ULTIMATE BANNING</div>
+
+</div>
+
+<div class="container">
+
+<div class="card"><a href="https://www.mediafire.com/file/48z6hl48wr74e9y/script_%25231.txt/file"><i class="fa-solid fa-code"></i> SCRIPT 1</a></div>
+<div class="card"><a href="https://www.mediafire.com/file/cmvk62adrcea66z/script_%25232.txt/file"><i class="fa-solid fa-file"></i> SCRIPT 2</a></div>
+<div class="card"><a href="https://www.mediafire.com/file/07du503ydh1z2or/script_%2523_3.txt/file"><i class="fa-solid fa-terminal"></i> SCRIPT 3</a></div>
+<div class="card"><a href="https://example-script.com"><i class="fa-solid fa-bolt"></i> SCRIPT 4</a></div>
+<div class="card"><a href="https://example-script.com"><i class="fa-solid fa-shield"></i> SCRIPT 5</a></div>
+<div class="card"><a href="https://example-script.com"><i class="fa-solid fa-fire"></i> SCRIPT 6</a></div>
+<div class="card"><a href="https://example-script.com"><i class="fa-solid fa-bug"></i> SCRIPT 7</a></div>
+<div class="card"><a href="https://example-script.com"><i class="fa-solid fa-skull"></i> SCRIPT 8</a></div>
+<div class="card"><a href="https://example-script.com"><i class="fa-solid fa-gamepad"></i> SCRIPT 9</a></div>
+<div class="card"><a href="https://example-script.com"><i class="fa-solid fa-image"></i> BAN DP</a></div>
+
+</div>
+
+<div class="bigbtn">
+<a href="https://youtu.be/QoSgiaysqHE?si=vQcFjwAR8TNSCF3b">
+<i class="fa-solid fa-play"></i> WATCH METHOD
+</a>
+</div>
+
+<div class="bigbtn">
+<a href="https://www.mediafire.com/file/1o2lu7ke0tgxffi/MAR5WhatsApp_2.25.36.73.apk/file">
+<i class="fa-solid fa-download"></i> DOWNLOAD APK
+</a>
+</div>
+
+<div class="bigbtn">
+<a href="https://chat.whatsapp.com/L2mME5LS2bp9kbBx7xp0EA?mode=gi_t">
+<i class="fa-brands fa-whatsapp"></i> WHATSAPP GROUP
+</a>
+</div>
+
+<div class="bigbtn">
+<a href="https://whatsapp.com/channel/0029VbCX8kiAojYn2Xfk1V0K">
+<i class="fa-brands fa-whatsapp"></i> WHATSAPP CHANNEL
+</a>
+</div>
+
+<div class="bigbtn">
+<a href="https://example-giveaway.com">
+<i class="fa-solid fa-gift"></i> DAILY GIVEAWAY
+</a>
+</div>
+
+<div class="footer">
+© Shadow Official
+</div>
+
+</body>
+</html>
